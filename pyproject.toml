@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "auditd-rule-reload-event-order-validator"
+version = "1.0.0"
+description = "Deterministic auditd rule reload generation pinning and event order validator"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Feedback Task" }]
+dependencies = []
+
+[project.scripts]
+auditd-rule-reload-validator = "auditd_rule_reload_event_order_validator.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["auditd_rule_reload_event_order_validator*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
